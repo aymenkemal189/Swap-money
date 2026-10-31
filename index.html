@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="am">
 <head>
@@ -185,7 +187,7 @@ header{
 .hw-sub{font-size:10px;color:var(--muted);margin-top:6px;display:flex;align-items:center;gap:6px}
 .hw-sub .up{color:var(--green);font-weight:800}
 
-/* 🌟 UNIQUE HOME FEATURE: CYBER-YIELD MATRIX GAUGE */
+/* CYBER-YIELD MATRIX GAUGE */
 .yield-matrix-card{
   background:linear-gradient(145deg,#071724,#0b1322);border:1.2px solid rgba(0,242,254,.35);
   border-radius:20px;padding:14px;margin-bottom:12px;box-shadow:0 8px 25px rgba(0,0,0,.6);
@@ -283,7 +285,7 @@ header{
 .feed-info p{font-size:10px;color:var(--muted);margin-top:1px}
 .feed-amount{font-size:14.5px;font-weight:900;color:var(--green) !important}
 
-/* 🌟 BRAND NEW CLICK-WORTHY ADS STREAM UI (NO HOT, NO FAST, NO 17X2) */
+/* ADS STREAM UI */
 .ads-hero-header{
   background:linear-gradient(135deg,#061a29 0%,#091220 100%);border:1.2px solid var(--cyan);
   border-radius:20px;padding:16px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;
@@ -411,7 +413,7 @@ header{
 .v5-features li b{color:#fff}
 .v5-buy-btn{width:100%;padding:12px;border-radius:14px;border:none;font-weight:900;font-size:12px;cursor:pointer}
 
-/* 🌟 BRAND NEW WITHDRAWAL UI */
+/* BRAND NEW WITHDRAWAL UI */
 .wd-matrix-card{
   background:linear-gradient(145deg,#0c1a29 0%,#080f1c 100%);
   border:1.5px solid rgba(0,242,254,.35);border-radius:24px;padding:20px 16px;
@@ -443,28 +445,46 @@ header{
   border-radius:14px;color:#fff;font-size:13px;font-weight:800;outline:none;font-family:var(--font);
 }
 
-/* 🌟 3-STEP AUTOMATED PAYMENT WIZARD MODAL */
+/* 🌟 WIDE & SLEEK FINTECH MODAL STYLES */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);z-index:400;display:none;align-items:center;justify-content:center;padding:16px}
 .modal-overlay.active{display:flex}
 
-
-
-   
-/* ══════════════════════════════════════════════════════════════════
-   WIDE & SLEEK FINTECH MODAL STYLES (V5 - NO EMOJIS)
-══════════════════════════════════════════════════════════════════ */
 .wizard-checkout-card {
   position: relative;
   background: linear-gradient(165deg, #0b1324 0%, #060913 100%);
   border: 1.8px solid var(--cyan);
   border-radius: 28px;
   padding: 24px 20px;
-  max-width: 440px; /* ሰፋ ያለ ማራኪ እይታ */
+  max-width: 440px;
   width: 100%;
   max-height: 90vh;
   overflow-y: auto;
   color: #fff;
   box-shadow: 0 25px 60px rgba(0,0,0,0.95), 0 0 35px var(--cyan-glow);
+}
+
+.lc-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .18s;
+  z-index: 10;
+}
+.lc-close-btn:active {
+  transform: scale(0.9);
+  background: rgba(239, 68, 68, 0.2);
 }
 
 .wizard-steps-bar {
@@ -488,7 +508,6 @@ header{
   color: #000;
 }
 
-/* ሰፊና ግልጽ የክፍያ መመሪያ ሳጥን */
 .pay-guide-box {
   background: rgba(0, 242, 254, 0.04);
   border: 1px solid rgba(0, 242, 254, 0.2);
@@ -503,7 +522,6 @@ header{
   color: var(--cyan);
 }
 
-/* SMS ሲገባ ወዲያውኑ Ref ነጥሮ የሚያሳይበት ሳጥን */
 .extracted-ref-card {
   display: none;
   background: rgba(16, 185, 129, 0.1);
@@ -514,7 +532,6 @@ header{
   transition: all 0.2s ease;
 }
 
-/* የ 10 ደቂቃ ቆጣሪ */
 .countdown-timer-box {
   background: rgba(0, 242, 254, 0.06);
   border: 1px dashed var(--cyan);
@@ -531,7 +548,6 @@ header{
   letter-spacing: 1px;
 }
 
-/* የ 5 ደቂቃ የደህንነት እገዳ ማስጠንቀቂያ ሳጥን */
 .lockout-card-state {
   background: rgba(239, 68, 68, 0.12);
   border: 1.5px solid var(--red);
@@ -542,10 +558,69 @@ header{
   margin-bottom: 10px;
 }
 
+/* CARDS STYLING FOR RECEIPT, CAPTCHA, TERMS & SCHEDULE */
+.receipt-card, .captcha-card, .terms-card {
+  background: linear-gradient(165deg, #0b1324 0%, #060913 100%);
+  border: 1.5px solid var(--cyan);
+  border-radius: 24px;
+  padding: 22px 18px;
+  max-width: 360px;
+  width: 100%;
+  color: #fff;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.9), 0 0 25px var(--cyan-glow);
+  text-align: center;
+}
+.payout-schedule-banner {
+  background: linear-gradient(135deg, rgba(0,242,254,0.1), rgba(16,185,129,0.08));
+  border: 1px solid rgba(0,242,254,0.3);
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+.tg-profile-card {
+  background: var(--card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.tg-prof-left { display: flex; align-items: center; gap: 10px; }
+.tg-prof-av {
+  width: 38px; height: 38px; border-radius: 12px; background: var(--cyan-grad);
+  color: #000; font-weight: 900; display: flex; align-items: center; justify-content: center;
+  overflow: hidden; flex-shrink: 0;
+}
+.tg-prof-av img { width: 100%; height: 100%; object-fit: cover; }
+.tg-verified-pill {
+  background: rgba(16,185,129,0.15); border: 1px solid var(--green);
+  color: var(--green); font-size: 9px; font-weight: 900; padding: 3px 8px; border-radius: 10px;
+}
+.queue-card {
+  display: none;
+  background: linear-gradient(145deg, #0d1e2e, #07101c);
+  border: 1.5px solid var(--cyan);
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.queue-card.active { display: block; }
+.qc-processing-tag {
+  background: rgba(0,242,254,0.15); border: 1px solid var(--cyan);
+  color: var(--cyan); font-size: 9.5px; font-weight: 900; padding: 2px 8px; border-radius: 8px;
+}
+.trust-shield-card {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 12px;
+  margin-top: 10px;
+  text-align: center;
+}
 
-
-
-   
 /* LIVE BANK VERIFICATION RADAR */
 .radar-box{
   display:none;flex-direction:column;align-items:center;justify-content:center;
@@ -614,10 +689,6 @@ header{
 <body>
 
 <canvas id="fwCanvas"></canvas>
-
-<!-- ════════════════════════════════════════════════════
-     MODALS
-════════════════════════════════════════════════════ -->
 
 <!-- 1. Luxury Watch Ads Modal -->
 <div class="ad-modal" id="adModal">
@@ -688,15 +759,7 @@ header{
   </div>
 </div>
 
-
-
-
-
-   
-
-<!-- ════════════════════════════════════════════════════
-     ⚡ 3-STEP AUTOMATED GATEWAY PAYMENT WIZARD MODAL (CBE-FIRST)
-════════════════════════════════════════════════════ -->
+<!-- 6. 3-STEP AUTOMATED GATEWAY PAYMENT WIZARD MODAL (CBE-FIRST) -->
 <div class="modal-overlay" id="vipPaymentModal">
   <div class="wizard-checkout-card">
     <button class="lc-close-btn" onclick="closeVipPaymentModal()">✕</button>
@@ -712,14 +775,14 @@ header{
       <span class="w-step-pill" id="pillStep3">3. ማረጋገጫ</span>
     </div>
 
-    <!-- ── 5-MINUTE LOCKOUT WARNING (IF USER EXCEEDS 3 ATTEMPTS) ── -->
+    <!-- 5-MINUTE LOCKOUT WARNING -->
     <div class="lockout-card-state" id="wizardLockoutBox" style="display:none">
       <h4 style="font-size:13.5px;font-weight:900;color:var(--red);margin-bottom:4px">SECURITY LOCKOUT (5 MINUTES)</h4>
       <p style="font-size:10.5px;color:#fff;line-height:1.4">ከ 3 ጊዜ በላይ የተሳሳተ መረጃ በማስገባትዎ ምክንያት ማረጋገጫው ለ 5 ደቂቃ ተዘግቶብዎታል።</p>
       <div style="margin-top:10px;font-family:var(--mono);font-size:18px;font-weight:900;color:var(--red)" id="lockoutTimerDisplay">05:00</div>
     </div>
 
-    <!-- ── STEP 1: PACKAGE DETAILS ── -->
+    <!-- STEP 1: PACKAGE DETAILS -->
     <div class="checkout-step" id="payStep1">
       <div style="text-align:center;margin:10px 0 16px">
         <div id="vpModalTierPill" style="font-size:12px;font-weight:900;color:var(--cyan)">PRO TIER</div>
@@ -737,11 +800,10 @@ header{
       </button>
     </div>
 
-    <!-- ── STEP 2: ACCOUNT SELECTION, COPY & GUIDE (CBE FIRST) ── -->
+    <!-- STEP 2: ACCOUNT SELECTION, COPY & GUIDE (CBE FIRST) -->
     <div class="checkout-step" id="payStep2" style="display:none">
       <div style="font-size:11.5px;font-weight:900;color:#fff;margin-bottom:8px">የክፍያ መንገድ ይምረጡ፦</div>
       <div class="wd-method-select-grid" style="margin-bottom:12px">
-        <!-- 1. CBE BANK (መጀመሪያ ተቀምጧል) -->
         <div class="wd-m-card active" id="cardCbe" onclick="selectCheckoutMethod('cbe')">
           <img src="https://i.postimg.cc/Hk1pN2VS/20260805-174301.png" class="wd-m-logo" alt="CBE Bank">
           <div>
@@ -750,7 +812,6 @@ header{
           </div>
         </div>
 
-        <!-- 2. TELEBIRR (ሁለተኛ ተቀምጧል) -->
         <div class="wd-m-card" id="cardTelebirr" onclick="selectCheckoutMethod('telebirr')">
           <img src="https://i.postimg.cc/1zH5wqRj/20260805-174415.png" class="wd-m-logo" alt="Telebirr">
           <div>
@@ -760,7 +821,6 @@ header{
         </div>
       </div>
 
-      <!-- Account Box (CBE በነባሪነት ይታያል) -->
       <div style="background:linear-gradient(135deg, #0d1728, #070c18);border:1.2px solid rgba(0, 242, 254, 0.35);border-radius:16px;padding:14px;margin-bottom:12px">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
           <span id="checkoutAccProviderLabel" style="font-size:10px;font-weight:900;color:var(--muted)">የ CBE ባንክ ሂሳብ ቁጥር</span>
@@ -772,7 +832,6 @@ header{
         <div id="checkoutAccHolder" style="font-size:10.5px;color:#94a3b8">የአካውንት ስም: Aymen kemal</div>
       </div>
 
-      <!-- Clear Step-by-Step Payment Guide -->
       <div class="pay-guide-box" id="checkoutPaymentGuideText">
         <strong>የክፍያ አፈጻጸም መመሪያ፦</strong><br>
         1. ከላይ ያለውን የ CBE ሂሳብ ቁጥር ኮፒ በማድረግ ወደ CBE Mobile Banking ወይም CBE Birr ይግቡ።<br>
@@ -788,7 +847,7 @@ header{
       </button>
     </div>
 
-    <!-- ── STEP 3: 10-MIN COUNTDOWN & AUTO-EXTRACT VERIFICATION ── -->
+    <!-- STEP 3: 10-MIN COUNTDOWN & AUTO-EXTRACT VERIFICATION -->
     <div class="checkout-step" id="payStep3" style="display:none">
       <div class="countdown-timer-box">
         <div style="font-size:9.5px;color:var(--muted);font-weight:800;text-transform:uppercase">የክፍያ ማረጋገጫ ቀሪ ጊዜ</div>
@@ -807,7 +866,7 @@ header{
         </div>
       </div>
 
-      <!-- Security Notice & Remaining Attempts (3 Attempts / 5-Min Lockout) -->
+      <!-- Security Notice & Remaining Attempts -->
       <div style="margin:8px 0;padding:8px 10px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.25);border-radius:10px;font-size:10px;color:#fca5a5;line-height:1.4">
         ማሳሰቢያ፦ ይህ የክፍያ ማረጋገጫ ብቻ ነው። ከ 3 ሙከራ በኋላ ለ 5 ደቂቃ በራስ-ሰር ይታገዳል (Lock)!
         <div style="margin-top:4px;font-weight:900;color:#fff">የቀረዎት ሙከራ: <span id="verifyAttemptsLeft" style="color:var(--cyan)">3/3</span></div>
@@ -830,15 +889,6 @@ header{
   </div>
 </div>
 
-
-
-
-
-
-
-
-
-   
 <!-- 7. CUSTOMER SUPPORT MODAL -->
 <div class="support-chat-modal" id="supportModal">
   <div class="support-chat-wrapper">
@@ -892,9 +942,7 @@ header{
   </div>
 </div>
 
-<!-- ════════════════════════════════════════════════════
-     HEADER V5
-════════════════════════════════════════════════════ -->
+<!-- HEADER V5 -->
 <header>
   <div class="hdr-av" id="hdrAv">V5</div>
   <div class="hdr-info">
@@ -920,9 +968,7 @@ header{
   </div>
 </header>
 
-<!-- ════════════════════════════════════════════════════
-     PAGE 1: HOME (NEW MATRIX GAUGE, NO 30 ADS QUEST)
-════════════════════════════════════════════════════ -->
+<!-- PAGE 1: HOME -->
 <section class="page active" id="page-home">
   <div class="hero-wallet" id="heroWalletCard">
     <div class="hw-chip-emv"></div>
@@ -941,7 +987,6 @@ header{
     </div>
   </div>
 
-  <!-- 🌟 SPECIAL NEW HOME FEATURE: CYBER-YIELD MATRIX GAUGE -->
   <div class="yield-matrix-card">
     <div class="ym-top">
       <div style="font-size:12px;font-weight:900;color:#fff">
@@ -968,13 +1013,11 @@ header{
     </div>
   </div>
 
-  <!-- MINI PROMO CODE BAR -->
   <div class="mini-promo-card">
     <input type="text" id="promoCodeInput" class="mp-inp" placeholder="ፕሮሞ ኮድ እዚህ ያስገቡ...">
     <button class="mp-btn" onclick="startPromoClaimFlow()">ተቀበል</button>
   </div>
 
-  <!-- QUICK ACTIONS -->
   <div class="qa-row">
     <div class="qa-item" onclick="showPage('ads')">
       <div class="qa-circle"><svg viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12zM8 8l8 4-8 4V8z"/></svg></div>
@@ -1028,9 +1071,7 @@ header{
   <div id="liveFeed"></div>
 </section>
 
-<!-- ════════════════════════════════════════════════════
-     PAGE 2: WATCH ADS STREAM (PURE AD 01 / +20 ETB UI)
-════════════════════════════════════════════════════ -->
+<!-- PAGE 2: WATCH ADS STREAM -->
 <section class="page" id="page-ads">
   <div class="ads-hero-header">
     <div class="ads-hero-text">
@@ -1043,9 +1084,7 @@ header{
   <div class="pure-ad-grid" id="mainAdGrid"></div>
 </section>
 
-<!-- ════════════════════════════════════════════════════
-     PAGE 3: REFERRAL & 1M ETB COMPETITION
-════════════════════════════════════════════════════ -->
+<!-- PAGE 3: REFERRAL & 1M ETB COMPETITION -->
 <section class="page" id="page-invite" style="padding:0;position:relative">
   <div class="comp-top-banner-wrap">
     <img src="https://i.postimg.cc/43f6dXb2/20260910-081427.jpg" class="comp-top-banner-img" alt="1,000,000 ETB">
@@ -1164,9 +1203,7 @@ header{
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════
-     PAGE 4: PROFILE & V5 SUBSCRIPTION TIERS (SOLO, PRO, PREMIER)
-════════════════════════════════════════════════════ -->
+<!-- PAGE 4: PROFILE & V5 SUBSCRIPTION TIERS -->
 <section class="page" id="page-profile">
   <div class="profile-card-hero">
     <div class="prof-top-row">
@@ -1291,9 +1328,7 @@ header{
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════
-     PAGE 5: BRAND NEW WITHDRAWAL UI
-════════════════════════════════════════════════════ -->
+<!-- PAGE 5: WITHDRAWAL UI -->
 <section class="page" id="page-withdraw">
   <button class="btn btn-outline" style="padding:7px 14px;font-size:11px;margin-bottom:10px" onclick="showPage('profile')">
     ← ወደ Profile ተመለስ
@@ -1347,7 +1382,6 @@ header{
     <button style="width:100%;padding:10px;background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--cyan);border-radius:12px;font-size:11px;font-weight:800;cursor:pointer;margin-top:8px" onclick="openSupportModal()">የደንበኞች ድጋፍ ማዕከልን አነጋግር</button>
   </div>
 
-  <!-- 🌟 BRAND NEW WITHDRAWAL MATRIX CARD -->
   <div class="wd-matrix-card">
     <div class="wd-mc-top">
       <span class="wd-mc-title">Available for Payout</span>
@@ -1418,9 +1452,7 @@ header{
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════
-     BOTTOM NAVIGATION V5
-════════════════════════════════════════════════════ -->
+<!-- BOTTOM NAVIGATION V5 -->
 <nav class="bnav">
   <button class="ni active" data-p="home" onclick="showPage('home')">
     <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>መነሻ
@@ -1441,18 +1473,11 @@ header{
 
 <div id="toast"></div>
 
-
-
 <script>
 /* ══════════════════════════════════════════════════════════════════
-   SWAP MONEY V5 — CRASH-PROOF JAVASCRIPT ENGINE (AUDITED)
-   Zero Emojis • CBE First • 3 Attempts / 5-Min Lockout
-   Intelligent Ref Extractor (v2- / FT / DJ)
+   SWAP MONEY V5 — CRASH-PROOF JAVASCRIPT ENGINE (AUDITED & SYNCED)
 ══════════════════════════════════════════════════════════════════ */
 
-/* ═══════════════════════════════════════════════════════════════════
-   1. ALL SERVERS & ENDPOINTS CONFIGURATION
-═══════════════════════════════════════════════════════════════════ */
 const SERVERS_CONFIG = {
   MAIN_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbxDii62Bjz7KNxIFY9deeDDxnjNx1ifHu93GRxkhmpC9srZ_ZFSAtQgttQYh8o1pXmIgQ/exec',
   VERIFY_GATEWAY_URL: 'https://verifiy-server.app.aletcloud.com/api/verify',
@@ -1463,13 +1488,11 @@ const SERVERS_CONFIG = {
   BOT_USERNAME: 'Swapmoney_bot'
 };
 
-/* ── APP CONSTANTS & SETTINGS ── */
 const WELCOME_ETB     = 50;
 const REF_BONUS       = 50;
 const MIN_WD          = 2500;
 const AD_COOLDOWN_SEC = 2;
 
-/* ── PROMO CODES ── */
 const ACTIVE_PROMO_CODES = [
   'TELEBIRRMAX', 'CBEBIRR26', 'ETHIO100', 'ADDIS26', 'SAFARICOM50', 
   'HABESHA2X', 'BIRRBOOST', 'ARADA50', 'DIASPORA26', 'ENKUTATASH',
@@ -1479,7 +1502,6 @@ const ACTIVE_PROMO_CODES = [
   'VIPELITE', 'CASHBACK2026', 'MEGAWIN50', 'PROMO2026', 'LUCKY26'
 ];
 
-/* ── TASK LINKS & ICONS ── */
 const TG_CHANNEL1 = 'https://t.me/swapmoneybirr';
 const TG_CHANNEL2 = 'https://t.me/SwapMoney_ETH';
 const TG_BOT      = 'https://t.me/Swapmoney_bot';
@@ -1505,7 +1527,6 @@ const ALL_TASKS = [
 const activeTaskTimers = new Set();
 const taskTimers = {};
 
-/* ── የክፍያ አካውንቶች ውቅር (CBE FIRST) ── */
 const ACCOUNTS_CONFIG = {
   cbe: {
     label: 'የ CBE ባንክ ሂሳብ ቁጥር',
@@ -1523,7 +1544,6 @@ const ACCOUNTS_CONFIG = {
   }
 };
 
-/* ── አዲሶቹ 3 የ V5 SUBSCRIPTION ፓኬጆች ── */
 const V5_TIERS_CONFIG = {
   'SOLO': {
     name: 'SOLO TIER',
@@ -1856,7 +1876,7 @@ function updatePayoutScheduleUI() {
   }
 }
 
-/* ═══════════════ MASTER RENDER FUNCTION (SAFE GUARDED) ═══════════════ */
+/* ═══════════════ MASTER RENDER FUNCTION ═══════════════ */
 function render() {
   try {
     checkVipExpiry();
@@ -1891,7 +1911,6 @@ function render() {
     const mult = getVipMultiplier();
     setText('balSub', mult > 1 ? `ደረጃ ${lv.n} | ${mult}X ${tier} Multiplier Active` : `ደረጃ ${lv.n} | Standard Rate`);
 
-    // Home Earning Engine Gauge
     const speedTag = document.getElementById('homeYieldSpeedTag');
     if (speedTag) speedTag.textContent = mult > 1 ? `${mult}X ACTIVE` : '1X STANDARD';
     setText('todayAdsCountVal', S.daily30AdCount || 0);
@@ -1904,14 +1923,12 @@ function render() {
       engineFill.style.width = `${fillPct}%`;
     }
 
-    // Ads page badge
     const adBadge = document.getElementById('adMultiplierBadge');
     if (adBadge) {
       adBadge.textContent = mult > 1 ? `${mult}X ACTIVE` : '1X STANDARD';
       adBadge.style.color = mult > 1 ? 'var(--cyan)' : 'var(--muted)';
     }
 
-    // Withdrawal Page
     setText('wdBalDisplay', bal.toLocaleString());
     setText('minThresholdDisplay', `${MIN_WD.toLocaleString()} ETB`);
     const eligEl = document.getElementById('wdEligTag');
@@ -2000,7 +2017,7 @@ function renderProfileHub() {
   }
 }
 
-/* ═══════════════ 📱 1-TAP COPY ENGINE (CBE FIRST) ═══════════════ */
+/* ═══════════════ 📱 1-TAP COPY ENGINE ═══════════════ */
 let currentCheckoutMethod = 'cbe';
 
 function copyActiveAccount() {
@@ -2036,22 +2053,22 @@ function onCopySuccess(num) {
 }
 
 /* ══════════════════════════════════════════════════════════════════
-   🧠 INTELLIGENT REFERENCE EXTRACTOR (CBE v2- / FT & TELEBIRR DJ)
+   🧠 INTELLIGENT REFERENCE EXTRACTOR (v2- / FT / DJ)
 ══════════════════════════════════════════════════════════════════ */
 function extractCleanReference(input) {
   if (!input) return '';
   var text = String(input).trim();
 
-  // 1. CBE link ውስጥ ያለ v2-XXXXX ማውጣት (e.g. v2-hfHCxNICasIHc1XNTm27)
+  // 1. CBE link ውስጥ ያለ v2-XXXXX ማውጣት
   var cbeV2Match = text.match(/\b(v2-[A-Za-z0-9_-]{10,40})\b/i) || 
                    text.match(/mbreciept\.cbe\.com\.et\/(v2-[A-Za-z0-9_-]+)/i);
   if (cbeV2Match) return cbeV2Match[1];
 
-  // 2. CBE መደበኛ FT Transaction Number (e.g. FT26085XXXXX)
+  // 2. CBE መደበኛ FT Transaction Number
   var cbeFtMatch = text.match(/\b(FT[A-Za-z0-9]{8,24})\b/i);
   if (cbeFtMatch) return cbeFtMatch[1];
 
-  // 3. Telebirr DJ Transaction Number (e.g. DJT1FXC95H or from receipt link)
+  // 3. Telebirr DJ Transaction Number
   var teleMatch = text.match(/\b(DJ[A-Za-z0-9]{8,14})\b/i) ||
                   text.match(/receipt\/(DJ[A-Za-z0-9]+)/i) ||
                   text.match(/(?:transaction\s+number\s+is|የትራንዛክሽን\s*ቁጥር(?:ዎ)?\s*(?:ነው)?)\s*[:፡]?\s*([A-Za-z0-9]+)/i);
@@ -2094,10 +2111,10 @@ let selectedVipTier = 'PRO';
 let selectedVipPrice = 150;
 let currentWizardStep = 1;
 let wizardCountdownInterval = null;
-let wizardTimeLeft = 600; // 10 minutes
+let wizardTimeLeft = 600;
 let lockoutTimerInterval = null;
 let verifyAttempts = 0;
-let verifyPollingInterval = null;
+let verifyPollingTimeout = null;
 let isVerifyingBusy = false;
 
 function checkIsLockedOut() {
@@ -2111,6 +2128,15 @@ function checkIsLockedOut() {
     saveState();
   }
   return false;
+}
+
+function showLockoutUI() {
+  document.querySelectorAll('.checkout-step').forEach(s => s.style.display = 'none');
+  const ind = document.getElementById('wizardStepIndicator');
+  if (ind) ind.style.display = 'none';
+  const box = document.getElementById('wizardLockoutBox');
+  if (box) box.style.display = 'block';
+  startLockoutCountdown();
 }
 
 function startLockoutCountdown() {
@@ -2147,10 +2173,7 @@ function openVipUpgradeModal(tier, price) {
   const lockoutBox = document.getElementById('wizardLockoutBox');
 
   if (checkIsLockedOut()) {
-    document.querySelectorAll('.checkout-step').forEach(s => s.style.display = 'none');
-    document.getElementById('wizardStepIndicator').style.display = 'none';
-    if (lockoutBox) lockoutBox.style.display = 'block';
-    startLockoutCountdown();
+    showLockoutUI();
     modal?.classList.add('active');
     return;
   }
@@ -2165,7 +2188,6 @@ function openVipUpgradeModal(tier, price) {
   setText('vpSummaryPrice', `${tierCfg.price} ETB`);
   setText('vpModalPerks', tierCfg.perksText);
 
-  // CBE Bank ቀዳሚ ሆኖ ይመረጣል
   selectCheckoutMethod('cbe');
   goPayStep(1);
 
@@ -2173,7 +2195,7 @@ function openVipUpgradeModal(tier, price) {
 }
 
 function closeVipPaymentModal() {
-  if (verifyPollingInterval) clearInterval(verifyPollingInterval);
+  if (verifyPollingTimeout) clearTimeout(verifyPollingTimeout);
   if (wizardCountdownInterval) clearInterval(wizardCountdownInterval);
   if (lockoutTimerInterval) clearInterval(lockoutTimerInterval);
   isVerifyingBusy = false;
@@ -2206,7 +2228,7 @@ function goPayStep(stepNumber) {
 
 function start10MinWizardTimer() {
   clearInterval(wizardCountdownInterval);
-  wizardTimeLeft = 600; // 10 minutes
+  wizardTimeLeft = 600;
 
   const timerEl = document.getElementById('wizardCountdownTimer');
   function tick() {
@@ -2245,7 +2267,7 @@ function selectCheckoutMethod(method) {
   toast(`${method === 'cbe' ? 'CBE Bank' : 'Telebirr'} ተመርጧል`);
 }
 
-/* ── 🚀 ክፍያውን በ Apps Script በኩል ማረጋገጥ ── */
+/* ── 🚀 ክፍያውን በ Apps Script በኩል ማረጋገጥ (28s Timeout) ── */
 async function submitDirectGatewayPayment() {
   recordActivity();
   if (isVerifyingBusy) return;
@@ -2279,10 +2301,10 @@ async function submitDirectGatewayPayment() {
   if (radar) radar.style.display = 'flex';
 
   verifyAttempts = 0;
-  runVerificationAttempt(cleanRef);
+  runVerificationAttempt(cleanRef, rawInput);
 }
 
-async function runVerificationAttempt(cleanRef) {
+async function runVerificationAttempt(cleanRef, rawInput) {
   verifyAttempts++;
   const radarStatus = document.getElementById('radarStatusTxt');
   const radarSub = document.getElementById('radarSubTxt');
@@ -2298,11 +2320,12 @@ async function runVerificationAttempt(cleanRef) {
       vipTier: selectedVipTier,
       ref: cleanRef,
       method: currentCheckoutMethod === 'cbe' ? 'CBE Bank' : 'Telebirr',
-      fullSms: cleanRef
+      fullSms: rawInput || cleanRef
     };
 
+    // ባንክ ለመመለስ እስከ 18 ሰከንድ ሊፈጅ ስለሚችል ጊዜው ወደ 28 ሰከንድ ከፍ ተደርጓል
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 14000);
+    const timeoutId = setTimeout(() => controller.abort(), 28000);
 
     const res = await fetch(SERVERS_CONFIG.MAIN_SCRIPT_URL, {
       method: 'POST',
@@ -2313,14 +2336,14 @@ async function runVerificationAttempt(cleanRef) {
     clearTimeout(timeoutId);
 
     const data = await res.json();
-    handleGatewayResult(data, cleanRef);
+    handleGatewayResult(data, cleanRef, rawInput);
   } catch (err) {
     if (verifyAttempts < 12) {
       if (radarStatus) radarStatus.textContent = 'ኔትወርክ እየተሞከረ ነው... (Retrying)';
-      clearInterval(verifyPollingInterval);
-      verifyPollingInterval = setTimeout(() => {
-        runVerificationAttempt(cleanRef);
-      }, 10000);
+      clearTimeout(verifyPollingTimeout);
+      verifyPollingTimeout = setTimeout(() => {
+        runVerificationAttempt(cleanRef, rawInput);
+      }, 7000);
     } else {
       stopVerificationRadar();
       toast('የባንክ ኔትወርክ ምላሽ አልሰጠም፤ እባክዎ ጥቂት ቆይተው እንደገና ይሞክሩ።');
@@ -2328,11 +2351,12 @@ async function runVerificationAttempt(cleanRef) {
   }
 }
 
-function handleGatewayResult(data, cleanRef) {
+function handleGatewayResult(data, cleanRef, rawInput) {
   const radarStatus = document.getElementById('radarStatusTxt');
   const radarSub = document.getElementById('radarSubTxt');
   const rawStatus = (data?.status || data?.result || '').toLowerCase();
 
+  // 1. የተረጋገጠ ክፍያ
   if (rawStatus === 'verified' || data?.verified === true || data?.result === 'success') {
     stopVerificationRadar();
 
@@ -2358,15 +2382,16 @@ function handleGatewayResult(data, cleanRef) {
     return;
   }
 
+  // 2. በመጣራት ላይ ያለ (Pending / Resolving) — የሙከራ ቆጣሪ አይቆጠርም
   if (rawStatus === 'pending' || rawStatus === 'resolving') {
     if (verifyAttempts < 12) {
       if (radarStatus) radarStatus.textContent = 'ክፍያው በባንክ በኩል በመረጋገጥ ላይ ነው...';
       if (radarSub) radarSub.textContent = `እባክዎ አይውጡ፣ ራሱ ያጣራል (ሙከራ ${verifyAttempts}/12)`;
 
-      clearInterval(verifyPollingInterval);
-      verifyPollingInterval = setTimeout(() => {
-        runVerificationAttempt(cleanRef);
-      }, 10000);
+      clearTimeout(verifyPollingTimeout);
+      verifyPollingTimeout = setTimeout(() => {
+        runVerificationAttempt(cleanRef, rawInput);
+      }, 7000);
       return;
     } else {
       stopVerificationRadar();
@@ -2375,6 +2400,24 @@ function handleGatewayResult(data, cleanRef) {
     }
   }
 
+  // 3. ጊዜያዊ የሰርቨር ችግር (Retry) — የሰው ሙከራ አያቃጥልም!
+  if (rawStatus === 'retry') {
+    stopVerificationRadar();
+    toast(data?.message || 'ጊዜያዊ የሰርቨር ችግር፤ እባክዎ ጥቂት ቆይተው እንደገና ይሞክሩ።');
+    return;
+  }
+
+  // 4. በሰርቨር ደረጃ የታገደ (Locked)
+  if (rawStatus === 'locked') {
+    stopVerificationRadar();
+    S.lockoutUntil = Date.now() + 5 * 60 * 1000;
+    saveState();
+    showLockoutUI();
+    toast(data?.message || 'ለ 5 ደቂቃ ታግደዋል፤ እባክዎ ጥቂት ቆይተው ይሞክሩ።');
+    return;
+  }
+
+  // 5. ትክክለኛ ውድቅ ክፍያ (AlreadyUsed, InvalidAmount, Rejected)
   stopVerificationRadar();
 
   S.verifyFailCount = (S.verifyFailCount || 0) + 1;
@@ -2384,15 +2427,9 @@ function handleGatewayResult(data, cleanRef) {
   setText('verifyAttemptsLeft', `${attemptsLeft}/3`);
 
   if (S.verifyFailCount >= 3) {
-    S.lockoutUntil = Date.now() + 5 * 60 * 1000; // 5 ደቂቃ
+    S.lockoutUntil = Date.now() + 5 * 60 * 1000;
     saveState();
-
-    document.querySelectorAll('.checkout-step').forEach(s => s.style.display = 'none');
-    document.getElementById('wizardStepIndicator').style.display = 'none';
-    const lockoutBox = document.getElementById('wizardLockoutBox');
-    if (lockoutBox) lockoutBox.style.display = 'block';
-    startLockoutCountdown();
-
+    showLockoutUI();
     toast('ከ 3 ጊዜ በላይ የተሳሳተ ሙከራ በማድረስዎ ምክንያት ለ 5 ደቂቃ ታግደዋል!');
     return;
   }
@@ -2407,7 +2444,7 @@ function handleGatewayResult(data, cleanRef) {
 }
 
 function stopVerificationRadar() {
-  if (verifyPollingInterval) clearInterval(verifyPollingInterval);
+  if (verifyPollingTimeout) clearTimeout(verifyPollingTimeout);
   isVerifyingBusy = false;
   const radar = document.getElementById('radarScanBox');
   const submitBtn = document.getElementById('vpSubmitBtn');
@@ -2415,7 +2452,7 @@ function stopVerificationRadar() {
   if (submitBtn) submitBtn.disabled = false;
 }
 
-/* ═══════════════ 📋 ALL TASKS ENGINE ═══════════════ */
+/* ═══════════════ ALL TASKS ENGINE ═══════════════ */
 function taskGrid4ColHTML(t, prefix) {
   const done = S.completedTasks && S.completedTasks.includes(t.id);
   return `<div class="task-mini-card">
@@ -2436,7 +2473,7 @@ function renderHomeTasks() {
   } catch (e) {}
 }
 
-/* ═══════════════ 🌟 BRAND NEW ADS STREAM RENDERER ═══════════════ */
+/* ═══════════════ ADS STREAM RENDERER ═══════════════ */
 function renderPureAdsGrid() {
   const mEl = document.getElementById('mainAdGrid');
   if (!mEl) return;
@@ -2789,7 +2826,7 @@ async function apiPost(payload) {
   return await res.json();
 }
 
-/* ═══════════════ 1,000,000 ETB LEADERBOARD ═══════════════ */
+/* ═══════════════ 1,000,000 ETB LEADERBOARD (WITH RESILIENT FALLBACK) ═══════════════ */
 let allLbData = [];
 let isExpanded100 = false;
 const PRIZES_TOP10 = ['100,000 ETB', '70,000 ETB', '50,000 ETB', '30,000 ETB', '20,000 ETB', '15,000 ETB', '10,000 ETB', '8,000 ETB', '5,000 ETB', '3,000 ETB'];
@@ -2891,7 +2928,12 @@ function updateMyRankTab() {
 async function fetchLiveLeaderboard() {
   try {
     toast('ደረጃዎችን በማደስ ላይ...');
-    const res = await fetch(`${SERVERS_CONFIG.LEADERBOARD_API_URL}?t=` + Date.now(), { headers: { 'Cache-Control': 'no-cache' } });
+    let res;
+    try {
+      res = await fetch(`${SERVERS_CONFIG.LEADERBOARD_API_URL}?t=` + Date.now(), { headers: { 'Cache-Control': 'no-cache' } });
+    } catch(errLb) {
+      res = await fetch(`${SERVERS_CONFIG.MAIN_SCRIPT_URL}?action=leaderboard&t=` + Date.now());
+    }
     const json = await res.json();
     if (json && (json.result === 'success' || Array.isArray(json.data) || Array.isArray(json))) {
       const rawData = json.data || (Array.isArray(json) ? json : []);
@@ -2916,9 +2958,7 @@ function toggleFull100List() {
   renderLeaderboardUI();
 }
 
-/* ══════════════════════════════════════════════════════════════════
-   FIREWORKS PHYSICS ENGINE (CANVAS)
-══════════════════════════════════════════════════════════════════ */
+/* ═══════════════ FIREWORKS PHYSICS ENGINE ═══════════════ */
 function triggerFireworks() {
   const canvas = document.getElementById('fwCanvas');
   if (!canvas) return;
@@ -3020,9 +3060,7 @@ function shareInvite() {
   }
 }
 
-/* ══════════════════════════════════════════════════════════════════
-   WITHDRAWAL ENGINE (FREE, SOLO, PRO, PREMIER)
-══════════════════════════════════════════════════════════════════ */
+/* ═══════════════ WITHDRAWAL ENGINE ═══════════════ */
 function selFintechMethod(name, type) {
   recordActivity();
   S.selectedMethod = name;
@@ -3046,6 +3084,9 @@ function selFintechMethod(name, type) {
   markLocalMutation();
   toast(`${name} ተመርጧል`);
 }
+
+
+
 
 function renderWdButton() {
   const btn = document.getElementById('wdBtn');
@@ -3933,4 +3974,3 @@ window.toggleFull100List = toggleFull100List;
 </script>
 </body>
 </html>
-
