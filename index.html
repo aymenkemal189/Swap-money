@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="am">
 <head>
@@ -18,13 +17,10 @@
   --card:rgba(14, 20, 36, 0.92);
   --card-elevated:#121a2f;
   --card2:#15223c;
-  --card-glass:rgba(14, 20, 36, 0.75);
   
   --border:rgba(0, 242, 254, 0.22);
   --border-subtle:rgba(255, 255, 255, 0.07);
   --border2:rgba(255, 255, 255, 0.05);
-  --border-cyan:rgba(0, 242, 254, 0.45);
-  --border-gold:rgba(245, 208, 97, 0.4);
   
   --cyan:#00f2fe;
   --cyan-grad:linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
@@ -37,7 +33,6 @@
   --green:#10b981;
   --green-grad:linear-gradient(135deg, #10b981 0%, #059669 100%);
   --red:#ef4444;
-  --purple:#8b5cf6;
   
   --text:#ffffff;
   --muted:#94a3b8;
@@ -145,7 +140,6 @@ header{
 .card-title{font-size:13.5px;font-weight:900;display:flex;align-items:center;gap:7px;margin-bottom:12px}
 .sh{display:flex;align-items:center;justify-content:space-between;margin:16px 0 10px}
 .sh h3{font-size:13.5px;font-weight:900;letter-spacing:-0.2px}
-.sh a{font-size:11px;color:var(--cyan);font-weight:700;cursor:pointer}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
   border:none;border-radius:14px;font-weight:900;font-size:12px;cursor:pointer;
@@ -154,9 +148,7 @@ header{
 .btn:active{transform:scale(.96)}
 .btn-cyan{background:var(--cyan-grad);color:#000;box-shadow:0 5px 20px var(--cyan-glow)}
 .btn-cyan:disabled{background:var(--card2);color:var(--muted);box-shadow:none;cursor:not-allowed;opacity:.5}
-.btn-gold{background:var(--gold-grad);color:#000;box-shadow:0 5px 20px var(--gold-glow)}
 .btn-outline{background:transparent;border:1px solid var(--border);color:var(--cyan)}
-.btn-green{background:var(--green-grad);color:#fff;box-shadow:0 4px 15px rgba(16,185,129,.35)}
 .btn-block{width:100%}
 
 /* HERO WALLET */
@@ -375,7 +367,7 @@ header{
 .c-panel{display:none}.c-panel.active{display:block}
 .view-more-btn{width:100%;margin-top:10px;padding:9px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;color:var(--cyan);font-size:11px;font-weight:800;cursor:pointer}
 
-/* PROFILE & V5 TIERS (SOLO, PRO, PREMIER) */
+/* PROFILE, FEATURED GAME & V5 TIERS */
 .profile-card-hero{background:linear-gradient(145deg,#0f172a 0%,#090d18 100%);border:1.5px solid var(--border);border-radius:24px;padding:18px;margin-bottom:12px}
 .prof-top-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .prof-av-large{
@@ -396,6 +388,33 @@ header{
 .prof-wallet-box{background:var(--card2);border:1px solid var(--border2);border-radius:18px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
 .prof-wb-amt{font-size:22px;font-weight:900;color:#fff}
 .prof-wb-btn{background:var(--cyan-grad);color:#000;border:none;border-radius:12px;padding:8px 14px;font-weight:900;font-size:11px;cursor:pointer}
+
+/* FAST KENO FEATURED GAME CARD */
+.fast-keno-card{
+  background:linear-gradient(135deg,#09192b 0%,#0b1020 100%);
+  border:1.5px solid rgba(0,242,254,.45);
+  border-radius:20px;padding:12px;margin-bottom:14px;
+  display:flex;align-items:center;gap:12px;cursor:pointer;
+  box-shadow:0 10px 28px rgba(0,0,0,.65), 0 0 20px rgba(0,242,254,.12);
+  transition:transform .18s, border-color .18s;
+}
+.fast-keno-card:active{transform:scale(.98);border-color:var(--cyan)}
+.fast-keno-img{
+  width:72px;height:72px;border-radius:14px;object-fit:cover;
+  border:1.5px solid rgba(0,242,254,.5);flex-shrink:0;
+}
+.fast-keno-info{flex:1;min-width:0}
+.fast-keno-tag{
+  display:inline-block;background:rgba(16,185,129,.15);border:1px solid var(--green);
+  color:var(--green);font-size:8.5px;font-weight:900;padding:2px 7px;border-radius:8px;margin-bottom:4px;
+}
+.fast-keno-title{font-size:15px;font-weight:900;color:#fff;margin-bottom:2px}
+.fast-keno-sub{font-size:10.5px;color:var(--muted);line-height:1.35}
+.fast-keno-play{
+  background:var(--cyan-grad);color:#000;border:none;border-radius:12px;
+  padding:9px 13px;font-size:11px;font-weight:900;cursor:pointer;flex-shrink:0;
+  box-shadow:0 4px 14px var(--cyan-glow);
+}
 
 .v5-tier-grid{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
 .v5-pack-card{
@@ -445,7 +464,7 @@ header{
   border-radius:14px;color:#fff;font-size:13px;font-weight:800;outline:none;font-family:var(--font);
 }
 
-/* 🌟 WIDE & SLEEK FINTECH MODAL STYLES */
+/* WIDE & SLEEK FINTECH MODAL STYLES */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);z-index:400;display:none;align-items:center;justify-content:center;padding:16px}
 .modal-overlay.active{display:flex}
 
@@ -621,7 +640,7 @@ header{
   text-align: center;
 }
 
-/* LIVE BANK VERIFICATION RADAR */
+/* LIVE VERIFICATION RADAR */
 .radar-box{
   display:none;flex-direction:column;align-items:center;justify-content:center;
   padding:20px 10px;margin-bottom:12px;background:rgba(0,242,254,0.04);
@@ -759,7 +778,7 @@ header{
   </div>
 </div>
 
-<!-- 6. 3-STEP AUTOMATED GATEWAY PAYMENT WIZARD MODAL (CBE-FIRST) -->
+<!-- 6. 3-STEP AUTOMATED GATEWAY PAYMENT WIZARD MODAL (TELEBIRR ONLY) -->
 <div class="modal-overlay" id="vipPaymentModal">
   <div class="wizard-checkout-card">
     <button class="lc-close-btn" onclick="closeVipPaymentModal()">✕</button>
@@ -800,43 +819,33 @@ header{
       </button>
     </div>
 
-    <!-- STEP 2: ACCOUNT SELECTION, COPY & GUIDE (CBE FIRST) -->
+    <!-- STEP 2: TELEBIRR ACCOUNT, COPY & GUIDE -->
     <div class="checkout-step" id="payStep2" style="display:none">
-      <div style="font-size:11.5px;font-weight:900;color:#fff;margin-bottom:8px">የክፍያ መንገድ ይምረጡ፦</div>
-      <div class="wd-method-select-grid" style="margin-bottom:12px">
-        <div class="wd-m-card active" id="cardCbe" onclick="selectCheckoutMethod('cbe')">
-          <img src="https://i.postimg.cc/Hk1pN2VS/20260805-174301.png" class="wd-m-logo" alt="CBE Bank">
-          <div>
-            <div class="wd-m-name">CBE Bank</div>
-            <div class="wd-m-sub">ንግድ ባንክ</div>
-          </div>
-        </div>
-
-        <div class="wd-m-card" id="cardTelebirr" onclick="selectCheckoutMethod('telebirr')">
-          <img src="https://i.postimg.cc/1zH5wqRj/20260805-174415.png" class="wd-m-logo" alt="Telebirr">
-          <div>
-            <div class="wd-m-name">Telebirr</div>
-            <div class="wd-m-sub">ቀጥታ በቴሌብር</div>
-          </div>
+      <div style="font-size:11.5px;font-weight:900;color:#fff;margin-bottom:8px">የክፍያ መንገድ (Telebirr)፦</div>
+      <div class="wd-m-card active" style="margin-bottom:12px;cursor:default">
+        <img src="https://i.postimg.cc/1zH5wqRj/20260805-174415.png" class="wd-m-logo" alt="Telebirr">
+        <div>
+          <div class="wd-m-name">Telebirr</div>
+          <div class="wd-m-sub">ቀጥታ በቴሌብር (P2P)</div>
         </div>
       </div>
 
       <div style="background:linear-gradient(135deg, #0d1728, #070c18);border:1.2px solid rgba(0, 242, 254, 0.35);border-radius:16px;padding:14px;margin-bottom:12px">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
-          <span id="checkoutAccProviderLabel" style="font-size:10px;font-weight:900;color:var(--muted)">የ CBE ባንክ ሂሳብ ቁጥር</span>
+          <span id="checkoutAccProviderLabel" style="font-size:10px;font-weight:900;color:var(--muted)">የ Telebirr ቁጥር (P2P)</span>
           <button style="background:rgba(0, 242, 254, 0.15);border:1px solid #00f2fe;color:#38bdf8;border-radius:8px;padding:4px 10px;font-size:10px;font-weight:900;cursor:pointer" onclick="copyActiveAccount()">
             <span id="copyIconState">ኮፒ</span> አድርግ
           </button>
         </div>
-        <div id="checkoutAccNumber" style="font-family:var(--mono);font-size:17px;font-weight:900;color:var(--cyan);letter-spacing:1px;margin:3px 0">1000562339427</div>
-        <div id="checkoutAccHolder" style="font-size:10.5px;color:#94a3b8">የአካውንት ስም: Aymen kemal</div>
+        <div id="checkoutAccNumber" style="font-family:var(--mono);font-size:17px;font-weight:900;color:var(--cyan);letter-spacing:1px;margin:3px 0">0968260447</div>
+        <div id="checkoutAccHolder" style="font-size:10.5px;color:#94a3b8">የአካውንት ስም: Nebyu Mohammed</div>
       </div>
 
       <div class="pay-guide-box" id="checkoutPaymentGuideText">
         <strong>የክፍያ አፈጻጸም መመሪያ፦</strong><br>
-        1. ከላይ ያለውን የ CBE ሂሳብ ቁጥር ኮፒ በማድረግ ወደ CBE Mobile Banking ወይም CBE Birr ይግቡ።<br>
-        2. ትክክለኛውን የፓኬጅ መጠን ያስተላልፉ።<br>
-        3. ክፍያው ሲጠናቀቅ በደረሰኙ ላይ ያለውን የትራንዛክሽን ቁጥር (e.g. FT... ወይም v2-...) ኮፒ በማድረግ ይዘው ይመለሱ።
+        1. ከላይ ያለውን የ Telebirr ቁጥር ኮፒ በማድረግ ወደ Telebirr App ወይም *127# ይግቡ።<br>
+        2. ትክክለኛውን የፓኬጅ መጠን ወደ 0968260447 ያስተላልፉ።<br>
+        3. ክፍያው ሲጠናቀቅ የደረሰዎትን የትራንዛክሽን ቁጥር (TxID) ወይም ሙሉ SMS ኮፒ በማድረግ ይዘው ይመለሱ።
       </div>
 
       <button class="btn btn-cyan btn-block" style="padding:14px;font-size:13px" onclick="goPayStep(3)">
@@ -855,14 +864,14 @@ header{
         <div style="font-size:9px;color:var(--muted);margin-top:2px">በዚህ ጊዜ ውስጥ ትክክለኛውን SMS ወይም TxID ያስገቡ</div>
       </div>
 
-      <div style="font-size:11px;font-weight:800;color:#fff;margin-bottom:4px">የደረሰዎትን ሙሉ SMS፣ Link ወይም TxID እዚህ ያስገቡ፦</div>
-      <textarea id="vpRefInput" rows="3" placeholder="ከባንክ ወይም ከቴሌብር የደረሰዎትን ሙሉ SMS ወይም የደረሰኝ Link እዚህ Paste ያድርጉ..." oninput="autoDetectTransactionRef()" style="width:100%;padding:10px;background:#050811;border:1px solid var(--border);border-radius:12px;color:var(--cyan);font-family:var(--mono);font-size:11px;outline:none;resize:none"></textarea>
+      <div style="font-size:11px;font-weight:800;color:#fff;margin-bottom:4px">ከቴሌብር የደረሰዎትን ሙሉ SMS፣ Link ወይም TxID እዚህ ያስገቡ፦</div>
+      <textarea id="vpRefInput" rows="3" placeholder="ከቴሌብር የደረሰዎትን ሙሉ SMS ወይም የደረሰኝ Link እዚህ Paste ያድርጉ..." oninput="autoDetectTransactionRef()" style="width:100%;padding:10px;background:#050811;border:1px solid var(--border);border-radius:12px;color:var(--cyan);font-family:var(--mono);font-size:11px;outline:none;resize:none"></textarea>
 
       <!-- Auto Extracted TxID Live Feedback Badge -->
       <div class="extracted-ref-card" id="extractedRefBadge">
         <div style="display:flex;justify-content:space-between;align-items:center">
           <span style="font-size:10px;color:var(--green);font-weight:900" id="detectedTypeTag">የተገኘው ትክክለኛ REF</span>
-          <span style="font-family:var(--mono);font-size:12px;font-weight:900;color:#fff" id="detectedRefValue">FT...</span>
+          <span style="font-family:var(--mono);font-size:12px;font-weight:900;color:#fff" id="detectedRefValue">TxID...</span>
         </div>
       </div>
 
@@ -875,7 +884,7 @@ header{
       <!-- Radar Animation -->
       <div class="radar-box" id="radarScanBox">
         <div class="radar-circle"></div>
-        <h4 style="font-size:12px;font-weight:900;color:var(--cyan);margin-bottom:4px" id="radarStatusTxt">በባንክ ኔትወርክ በመጣራት ላይ...</h4>
+        <h4 style="font-size:12px;font-weight:900;color:var(--cyan);margin-bottom:4px" id="radarStatusTxt">በቴሌብር ኔትወርክ በመጣራት ላይ...</h4>
         <p style="font-size:9.5px;color:var(--muted)" id="radarSubTxt">እባክዎ ጥቂት ሰከንዶች ይጠብቁ (ሙከራ 1/12)</p>
       </div>
 
@@ -883,7 +892,7 @@ header{
         ክፍያውን አረጋግጥ (Verify Payment) ➔
       </button>
       <button class="btn btn-outline btn-block" style="margin-top:6px;border-color:transparent;color:var(--muted)" onclick="goPayStep(2)">
-        ← አካውንት ቁጥር ቀይር
+        ← ወደ ኋላ ተመለስ
       </button>
     </div>
   </div>
@@ -1193,17 +1202,9 @@ header{
     </div>
     <button class="cfb-btn">Share Now</button>
   </div>
-
-  <div style="display:none">
-    <span id="refProgText">0/15</span>
-    <span id="refCount">0</span>
-    <span id="refEarned">0 ETB</span>
-    <div id="refProgFill"></div>
-    <input id="refLinkInp" readonly>
-  </div>
 </section>
 
-<!-- PAGE 4: PROFILE & V5 SUBSCRIPTION TIERS -->
+<!-- PAGE 4: PROFILE, FAST KENO & V5 SUBSCRIPTION TIERS -->
 <section class="page" id="page-profile">
   <div class="profile-card-hero">
     <div class="prof-top-row">
@@ -1237,6 +1238,21 @@ header{
         ገንዘብ ማውጫ ➔
       </button>
     </div>
+  </div>
+
+  <!-- FEATURED GAME: FAST KENO -->
+  <div class="sh">
+    <h3>ጨዋታዎች (Games)</h3>
+    <span style="font-size:9.5px;color:var(--green);font-weight:800">LIVE NOW</span>
+  </div>
+  <div class="fast-keno-card" onclick="openFastKenoGame()">
+    <img class="fast-keno-img" src="https://i.postimg.cc/598fKqX8/Screenshot-20261020-164447-Chrome(1)(1).jpg" alt="Fast keno">
+    <div class="fast-keno-info">
+      <span class="fast-keno-tag">FEATURED GAME</span>
+      <div class="fast-keno-title">Fast keno</div>
+      <div class="fast-keno-sub">ፈጣን ኬኖ ጨዋታ — አሁኑኑ ገብተው ይጫወቱ!</div>
+    </div>
+    <button class="fast-keno-play" type="button">ይጫወቱ ➔</button>
   </div>
 
   <!-- Free Member Restrictions -->
@@ -1480,9 +1496,6 @@ header{
 
 const SERVERS_CONFIG = {
   MAIN_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbxDii62Bjz7KNxIFY9deeDDxnjNx1ifHu93GRxkhmpC9srZ_ZFSAtQgttQYh8o1pXmIgQ/exec',
-  VERIFY_GATEWAY_URL: 'https://verifiy-server.app.aletcloud.com/api/verify',
-  SECRET_TOKEN: 'Verifi_Prod_9842_Aymen_X9!2026',
-  VERIFY_TOKEN: 'Aymen2026',
   SUPPORT_SERVER_URL: 'https://support-urrw.onrender.com',
   LEADERBOARD_API_URL: 'https://leaderbord-server.vercel.app/api/leaderboard',
   BOT_USERNAME: 'Swapmoney_bot'
@@ -1492,6 +1505,8 @@ const WELCOME_ETB     = 50;
 const REF_BONUS       = 50;
 const MIN_WD          = 2500;
 const AD_COOLDOWN_SEC = 2;
+
+const FAST_KENO_URL = 'https://t.me/Hulubetethbot/hulubet?startapp=game_keno';
 
 const ACTIVE_PROMO_CODES = [
   'TELEBIRRMAX', 'CBEBIRR26', 'ETHIO100', 'ADDIS26', 'SAFARICOM50', 
@@ -1504,43 +1519,35 @@ const ACTIVE_PROMO_CODES = [
 
 const TG_CHANNEL1 = 'https://t.me/swapmoneybirr';
 const TG_CHANNEL2 = 'https://t.me/SwapMoney_ETH';
-const TG_BOT      = 'https://t.me/Swapmoney_bot';
 const YT_SUB      = 'https://www.youtube.com/@swapmoneyeth';
-const YT_SUB2     = 'https://youtube.com/@ethioonlinework1?si=F2b0qRp7olWkUQXH';
+const YT_SUB2     = 'https://t.me/Hulubetethbot/hulubet?startapp=8684536131';
 const YT_VID1     = 'https://youtu.be/R_vcyPNxAW4?si=0ntjQfo-Okvg37Ax';
-const BUNA_BOT    = 'https://t.me/Bunaairdropbot/buna?startapp=1493452810';
-const PROMO_BOT   = 'https://t.me/tikvahetcryptobot/tikvaheth';
+const BUNA_BOT    = 'https://t.me/Hulubetethbot/hulubet?startapp=8684536131';
+const PROMO_BOT   = 'https://t.me/Hulubetethbot/hulubet?startapp=8684536131';
 
 const TG_ICON = 'https://static.vecteezy.com/system/resources/previews/023/986/562/non_2x/telegram-logo-telegram-logo-transparent-telegram-icon-transparent-free-free-png.png';
 const YT_ICON = 'https://static.vecteezy.com/system/resources/thumbnails/018/930/572/small_2x/youtube-logo-youtube-icon-transparent-free-png.png';
 
 const ALL_TASKS = [
-  { id: 'tg1',      label: 'TG Channel 1',        reward: 35, dur: 30, link: TG_CHANNEL1, icon: TG_ICON, bg: 'rgba(0,242,254,.15)' },
-  { id: 'tg2',      label: 'TG Channel 2',        reward: 35, dur: 30, link: TG_CHANNEL2, icon: TG_ICON, bg: 'rgba(0,242,254,.15)' },
-  { id: 'promobot', label: 'Promo Bot Join',      reward: 30, dur: 20, link: PROMO_BOT,   icon: TG_ICON, bg: 'rgba(245,208,97,.15)' },
-  { id: 'ytsub1',   label: 'YouTube Sub 1',       reward: 35, dur: 60, link: YT_SUB,      icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
-  { id: 'ytsub2',   label: 'YouTube Sub 2',       reward: 35, dur: 60, link: YT_SUB2,     icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
-  { id: 'ytvid1',   label: 'YouTube Video',       reward: 25, dur: 60, link: YT_VID1,     icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
-  { id: 'bunabot',  label: 'Buna Bot Join',       reward: 25, dur: 30, link: BUNA_BOT,    icon: TG_ICON, bg: 'rgba(0,242,254,.15)' }
+  { id: 'tg1',      label: 'TG Channel 1',   reward: 35, dur: 30, link: TG_CHANNEL1, icon: TG_ICON, bg: 'rgba(0,242,254,.15)' },
+  { id: 'tg2',      label: 'TG Channel 2',   reward: 35, dur: 30, link: TG_CHANNEL2, icon: TG_ICON, bg: 'rgba(0,242,254,.15)' },
+  { id: 'promobot', label: 'Promo Bot Join', reward: 30, dur: 20, link: PROMO_BOT,   icon: TG_ICON, bg: 'rgba(245,208,97,.15)' },
+  { id: 'ytsub1',   label: 'YouTube Sub 1',  reward: 35, dur: 60, link: YT_SUB,      icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
+  { id: 'ytsub2',   label: 'YouTube Sub 2',  reward: 35, dur: 60, link: YT_SUB2,     icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
+  { id: 'ytvid1',   label: 'YouTube Video',  reward: 25, dur: 60, link: YT_VID1,     icon: YT_ICON, bg: 'rgba(239,68,68,.15)' },
+  { id: 'bunabot',  label: 'Buna Bot Join',  reward: 25, dur: 30, link: BUNA_BOT,    icon: TG_ICON, bg: 'rgba(0,242,254,.15)' }
 ];
 
 const activeTaskTimers = new Set();
 const taskTimers = {};
 
 const ACCOUNTS_CONFIG = {
-  cbe: {
-    label: 'የ CBE ባንክ ሂሳብ ቁጥር',
-    displayNumber: '1000562339427',
-    cleanNumber: '1000562339427',
-    holder: 'የአካውንት ስም: Aymen kemal',
-    guideText: 'በ CBE Mobile Banking ወይም CBE Birr ወደ 1000562339427 ገንዘብ ያስተላልፉ። ከዛ በደረሰኙ ላይ ያለውን የትራንዛክሽን ቁጥር (e.g. FT... ወይም v2-...) ኮፒ በማድረግ ይዘው ይመለሱ።'
-  },
   telebirr: {
     label: 'የ Telebirr ቁጥር (P2P)',
     displayNumber: '0968260447',
     cleanNumber: '0968260447',
     holder: 'የአካውንት ስም: Nebyu Mohammed',
-    guideText: 'ወደ Telebirr App ወይም *127# በመግባት ወደ 0968260447 ገንዘብ ያስተላልፉ። ከዛ የደረሰዎትን የትራንዛክሽን ቁጥር (TxID e.g. DJC5Q7...) ወይም ሙሉ SMS ኮፒ ያድርጉ።'
+    guideText: 'ወደ Telebirr App ወይም *127# በመግባት ወደ 0968260447 ገንዘብ ያስተላልፉ። ከዛ የደረሰዎትን የትራንዛክሽን ቁጥር (TxID) ወይም ሙሉ SMS ኮፒ ያድርጉ።'
   }
 };
 
@@ -1549,27 +1556,18 @@ const V5_TIERS_CONFIG = {
     name: 'SOLO TIER',
     price: 100,
     multiplier: 2,
-    refBonus: 75,
-    reqRefs: 15,
-    skipAdsReq: true,
     perksText: '2X የማስታወቂያ ክፍያ + የማስታወቂያ ግዴታ ይነሳል'
   },
   'PRO': {
     name: 'PRO TIER',
     price: 150,
     multiplier: 4,
-    refBonus: 100,
-    reqRefs: 2,
-    skipAdsReq: true,
     perksText: '4X የማስታወቂያ ክፍያ + 2 ሰው ብቻ መጋበዝ + 24hr ክፍያ'
   },
   'PREMIER': {
     name: 'PREMIER TIER',
     price: 200,
     multiplier: 8,
-    refBonus: 150,
-    reqRefs: 0,
-    skipAdsReq: true,
     perksText: '8X የማስታወቂያ ክፍያ + 0 ሰው መጋበዝ + ቅጽበታዊ ክፍያ'
   }
 };
@@ -1660,9 +1658,6 @@ if (tg) {
       setText('hdrWelcome', `እንኳን ደህና መጡ, ${tgUser.first_name}`);
       setText('hdrUser', userTag);
 
-      const refInp = document.getElementById('refLinkInp');
-      if (refInp) refInp.value = `https://t.me/${SERVERS_CONFIG.BOT_USERNAME}/swapmoney?startapp=ref_${tgUser.id}`;
-
       const wdAv = document.getElementById('wdProfileAv');
       if (wdAv) {
         if (tgUser.photo_url) wdAv.innerHTML = `<img src="${tgUser.photo_url}" alt="Profile">`;
@@ -1693,7 +1688,7 @@ if (tg) {
   setText('profBigId', devMockUid);
 }
 
-/* ═══════════════ STATE MANAGEMENT ENGINE ═══════════════ */
+/* ═══════════════ STATE MANAGEMENT ENGINE (PRESERVED KEYS) ═══════════════ */
 const ACTIVE_UID = tgUser ? tgUser.id : devMockUid;
 const KEY_V5 = `sm_v5_${ACTIVE_UID}`;
 
@@ -1706,7 +1701,7 @@ function loadState() {
     totalRefs: 0,
     isWdTaskActive: false,
     hasWelcomed: false,
-    selectedMethod: 'CBE Bank',
+    selectedMethod: 'Telebirr',
     streakDays: 0,
     lastLoginDate: '',
     lastAdFinishedTime: 0,
@@ -1839,6 +1834,15 @@ function showPage(id) {
   } catch (err) {}
 }
 
+function openFastKenoGame() {
+  recordActivity();
+  if (tg && tg.openTelegramLink) {
+    tg.openTelegramLink(FAST_KENO_URL);
+  } else {
+    window.open(FAST_KENO_URL, '_blank');
+  }
+}
+
 /* ═══════════════ PAYOUT SCHEDULE CALCULATOR ═══════════════ */
 function getNextPayoutDate() {
   const now = new Date();
@@ -1846,11 +1850,9 @@ function getNextPayoutDate() {
   const month = now.getMonth();
   const day = now.getDate();
 
-  let targetDate;
-  if (day < 4) targetDate = new Date(year, month, 4);
-  else if (day < 19) targetDate = new Date(year, month, 19);
-  else targetDate = new Date(year, month + 1, 4);
-  return targetDate;
+  if (day < 4) return new Date(year, month, 4);
+  if (day < 19) return new Date(year, month, 19);
+  return new Date(year, month + 1, 4);
 }
 
 function updatePayoutScheduleUI() {
@@ -1883,7 +1885,6 @@ function render() {
     updatePayoutScheduleUI();
 
     const bal  = S.balance || 0;
-    const refs = S.totalRefs || 0;
     const lv   = getLevel(bal);
     const tier = (S.vipTier || 'None').toUpperCase();
 
@@ -1949,8 +1950,6 @@ function render() {
     else if (tier === 'PRO') refRate = 100;
     else if (tier === 'SOLO') refRate = 75;
 
-    setText('refEarned', (refs * refRate).toLocaleString() + ' ETB');
-    setText('refCount', refs);
     setText('homeInvitePctBadge', `${refRate} ETB`);
     const inviteTxt = document.getElementById('homeInviteBannerTxt');
     if (inviteTxt) inviteTxt.innerHTML = `ሰው ሲጋብዙ <span style="color:var(--cyan);font-weight:800">${refRate} ETB</span> በቀጥታ ያግኙ!`;
@@ -2017,12 +2016,12 @@ function renderProfileHub() {
   }
 }
 
-/* ═══════════════ 📱 1-TAP COPY ENGINE ═══════════════ */
-let currentCheckoutMethod = 'cbe';
+/* ═══════════════ 1-TAP COPY ENGINE (TELEBIRR) ═══════════════ */
+let currentCheckoutMethod = 'telebirr';
 
 function copyActiveAccount() {
   recordActivity();
-  const cleanNum = ACCOUNTS_CONFIG[currentCheckoutMethod].cleanNumber;
+  const cleanNum = ACCOUNTS_CONFIG.telebirr.cleanNumber;
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(cleanNum).then(() => {
@@ -2053,46 +2052,38 @@ function onCopySuccess(num) {
 }
 
 /* ══════════════════════════════════════════════════════════════════
-   🧠 INTELLIGENT REFERENCE EXTRACTOR (v2- / FT / DJ)
+   TELEBIRR REFERENCE EXTRACTOR
 ══════════════════════════════════════════════════════════════════ */
 function extractCleanReference(input) {
   if (!input) return '';
-  var text = String(input).trim();
+  const text = String(input).trim();
 
-  // 1. CBE link ውስጥ ያለ v2-XXXXX ማውጣት
-  var cbeV2Match = text.match(/\b(v2-[A-Za-z0-9_-]{10,40})\b/i) || 
-                   text.match(/mbreciept\.cbe\.com\.et\/(v2-[A-Za-z0-9_-]+)/i);
-  if (cbeV2Match) return cbeV2Match[1];
-
-  // 2. CBE መደበኛ FT Transaction Number
-  var cbeFtMatch = text.match(/\b(FT[A-Za-z0-9]{8,24})\b/i);
-  if (cbeFtMatch) return cbeFtMatch[1];
-
-  // 3. Telebirr DJ Transaction Number
-  var teleMatch = text.match(/\b(DJ[A-Za-z0-9]{8,14})\b/i) ||
-                  text.match(/receipt\/(DJ[A-Za-z0-9]+)/i) ||
-                  text.match(/(?:transaction\s+number\s+is|የትራንዛክሽን\s*ቁጥር(?:ዎ)?\s*(?:ነው)?)\s*[:፡]?\s*([A-Za-z0-9]+)/i);
+  // 1. Telebirr receipt URL or DJ / standard Telebirr TxID
+  const teleMatch = text.match(/receipt\/([A-Za-z0-9]{8,20})/i) ||
+                    text.match(/\b(DJ[A-Za-z0-9]{8,14})\b/i) ||
+                    text.match(/(?:transaction\s+number\s+is|የትራንዛክሽን\s*ቁጥር(?:ዎ)?\s*(?:ነው)?)\s*[:፡]?\s*([A-Za-z0-9]+)/i) ||
+                    text.match(/\b([A-Z]{2}[A-Z0-9]{8,12})\b/);
   if (teleMatch) return teleMatch[1];
 
-  // 4. ንጹህ ኮድ ብቻ ከሆነ
-  var rawClean = text.replace(/[^A-Za-z0-9_-]/g, '');
+  // 2. Clean code directly pasted
+  const rawClean = text.replace(/[^A-Za-z0-9_-]/g, '');
   if (rawClean.length >= 8 && rawClean.length <= 32) return rawClean;
 
   return text;
 }
 
 function autoDetectTransactionRef() {
-  var input = document.getElementById('vpRefInput')?.value || '';
-  var badge = document.getElementById('extractedRefBadge');
-  var tag = document.getElementById('detectedTypeTag');
-  var val = document.getElementById('detectedRefValue');
-  
+  const input = document.getElementById('vpRefInput')?.value || '';
+  const badge = document.getElementById('extractedRefBadge');
+  const tag = document.getElementById('detectedTypeTag');
+  const val = document.getElementById('detectedRefValue');
+
   if (!input.trim()) {
     if (badge) badge.style.display = 'none';
     return;
   }
 
-  var extracted = extractCleanReference(input);
+  const extracted = extractCleanReference(input);
   if (extracted && extracted !== input) {
     if (badge) badge.style.display = 'block';
     if (tag) tag.textContent = 'የተገኘው ትክክለኛ REF';
@@ -2105,7 +2096,7 @@ function autoDetectTransactionRef() {
 }
 
 /* ══════════════════════════════════════════════════════════════════
-   ⚡ 3-STEP WIZARD WITH 5-MINUTE LOCKOUT (3 ATTEMPTS)
+   3-STEP WIZARD WITH 5-MINUTE LOCKOUT (3 ATTEMPTS)
 ══════════════════════════════════════════════════════════════════ */
 let selectedVipTier = 'PRO';
 let selectedVipPrice = 150;
@@ -2151,6 +2142,7 @@ function startLockoutCountdown() {
       S.verifyFailCount = 0;
       saveState();
       document.getElementById('wizardLockoutBox').style.display = 'none';
+      document.getElementById('wizardStepIndicator').style.display = 'flex';
       goPayStep(1);
       return;
     }
@@ -2184,11 +2176,12 @@ function openVipUpgradeModal(tier, price) {
   const tierCfg = V5_TIERS_CONFIG[selectedVipTier] || V5_TIERS_CONFIG['PRO'];
   setText('vpModalTierPill', tierCfg.name);
   setText('vpSummaryTier', tierCfg.name);
-  setText('vpModalPrice', tierCfg.price);
+  const priceEl = document.getElementById('vpModalPrice');
+  if (priceEl) priceEl.innerHTML = `${tierCfg.price} <span style="font-size:16px;color:var(--cyan)">ETB</span>`;
   setText('vpSummaryPrice', `${tierCfg.price} ETB`);
   setText('vpModalPerks', tierCfg.perksText);
 
-  selectCheckoutMethod('cbe');
+  selectCheckoutMethod('telebirr');
   goPayStep(1);
 
   modal?.classList.add('active');
@@ -2249,25 +2242,18 @@ function start10MinWizardTimer() {
   wizardCountdownInterval = setInterval(tick, 1000);
 }
 
-function selectCheckoutMethod(method) {
-  recordActivity();
-  currentCheckoutMethod = method;
-
-  document.getElementById('cardCbe')?.classList.toggle('active', method === 'cbe');
-  document.getElementById('cardTelebirr')?.classList.toggle('active', method === 'telebirr');
-
-  const cfg = ACCOUNTS_CONFIG[method];
+function selectCheckoutMethod() {
+  currentCheckoutMethod = 'telebirr';
+  const cfg = ACCOUNTS_CONFIG.telebirr;
   setText('checkoutAccProviderLabel', cfg.label);
   setText('checkoutAccNumber', cfg.displayNumber);
   setText('checkoutAccHolder', cfg.holder);
 
   const guideBox = document.getElementById('checkoutPaymentGuideText');
   if (guideBox) guideBox.innerHTML = `<strong>የክፍያ አፈጻጸም መመሪያ፦</strong><br>${cfg.guideText}`;
-
-  toast(`${method === 'cbe' ? 'CBE Bank' : 'Telebirr'} ተመርጧል`);
 }
 
-/* ── 🚀 ክፍያውን በ Apps Script በኩል ማረጋገጥ (28s Timeout) ── */
+/* ── ክፍያውን በ Apps Script በኩል ማረጋገጥ (28s Timeout) ── */
 async function submitDirectGatewayPayment() {
   recordActivity();
   if (isVerifyingBusy) return;
@@ -2309,7 +2295,7 @@ async function runVerificationAttempt(cleanRef, rawInput) {
   const radarStatus = document.getElementById('radarStatusTxt');
   const radarSub = document.getElementById('radarSubTxt');
 
-  if (radarStatus) radarStatus.textContent = 'በባንክ ኔትወርክ በመጣራት ላይ...';
+  if (radarStatus) radarStatus.textContent = 'በቴሌብር ኔትወርክ በመጣራት ላይ...';
   if (radarSub) radarSub.textContent = `እባክዎ ጥቂት ሰከንዶች ይጠብቁ (ሙከራ ${verifyAttempts}/12)`;
 
   try {
@@ -2319,11 +2305,10 @@ async function runVerificationAttempt(cleanRef, rawInput) {
       username: tgUser ? (tgUser.username || tgUser.first_name) : 'Tester',
       vipTier: selectedVipTier,
       ref: cleanRef,
-      method: currentCheckoutMethod === 'cbe' ? 'CBE Bank' : 'Telebirr',
+      method: 'Telebirr',
       fullSms: rawInput || cleanRef
     };
 
-    // ባንክ ለመመለስ እስከ 18 ሰከንድ ሊፈጅ ስለሚችል ጊዜው ወደ 28 ሰከንድ ከፍ ተደርጓል
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 28000);
 
@@ -2346,7 +2331,7 @@ async function runVerificationAttempt(cleanRef, rawInput) {
       }, 7000);
     } else {
       stopVerificationRadar();
-      toast('የባንክ ኔትወርክ ምላሽ አልሰጠም፤ እባክዎ ጥቂት ቆይተው እንደገና ይሞክሩ።');
+      toast('ኔትወርክ ምላሽ አልሰጠም፤ እባክዎ ጥቂት ቆይተው እንደገና ይሞክሩ።');
     }
   }
 }
@@ -2356,7 +2341,6 @@ function handleGatewayResult(data, cleanRef, rawInput) {
   const radarSub = document.getElementById('radarSubTxt');
   const rawStatus = (data?.status || data?.result || '').toLowerCase();
 
-  // 1. የተረጋገጠ ክፍያ
   if (rawStatus === 'verified' || data?.verified === true || data?.result === 'success') {
     stopVerificationRadar();
 
@@ -2382,10 +2366,9 @@ function handleGatewayResult(data, cleanRef, rawInput) {
     return;
   }
 
-  // 2. በመጣራት ላይ ያለ (Pending / Resolving) — የሙከራ ቆጣሪ አይቆጠርም
   if (rawStatus === 'pending' || rawStatus === 'resolving') {
     if (verifyAttempts < 12) {
-      if (radarStatus) radarStatus.textContent = 'ክፍያው በባንክ በኩል በመረጋገጥ ላይ ነው...';
+      if (radarStatus) radarStatus.textContent = 'ክፍያው በቴሌብር በኩል በመረጋገጥ ላይ ነው...';
       if (radarSub) radarSub.textContent = `እባክዎ አይውጡ፣ ራሱ ያጣራል (ሙከራ ${verifyAttempts}/12)`;
 
       clearTimeout(verifyPollingTimeout);
@@ -2395,19 +2378,17 @@ function handleGatewayResult(data, cleanRef, rawInput) {
       return;
     } else {
       stopVerificationRadar();
-      toast('ክፍያዎ በባንክ ገና አልተጠናቀቀም፤ እባክዎ ከ 2 ደቂቃ በኋላ እንደገና ይሞክሩ።');
+      toast('ክፍያዎ ገና አልተጠናቀቀም፤ እባክዎ ከ 2 ደቂቃ በኋላ እንደገና ይሞክሩ።');
       return;
     }
   }
 
-  // 3. ጊዜያዊ የሰርቨር ችግር (Retry) — የሰው ሙከራ አያቃጥልም!
   if (rawStatus === 'retry') {
     stopVerificationRadar();
     toast(data?.message || 'ጊዜያዊ የሰርቨር ችግር፤ እባክዎ ጥቂት ቆይተው እንደገና ይሞክሩ።');
     return;
   }
 
-  // 4. በሰርቨር ደረጃ የታገደ (Locked)
   if (rawStatus === 'locked') {
     stopVerificationRadar();
     S.lockoutUntil = Date.now() + 5 * 60 * 1000;
@@ -2417,7 +2398,6 @@ function handleGatewayResult(data, cleanRef, rawInput) {
     return;
   }
 
-  // 5. ትክክለኛ ውድቅ ክፍያ (AlreadyUsed, InvalidAmount, Rejected)
   stopVerificationRadar();
 
   S.verifyFailCount = (S.verifyFailCount || 0) + 1;
@@ -2553,7 +2533,7 @@ function claimTask(id, reward) {
   recordActivity();
   if (!S.completedTasks) S.completedTasks = [];
   if (S.completedTasks.includes(id)) { toast('አስቀድሞ ተቀብለዋል!'); return; }
-  
+
   S.completedTasks.push(id);
   S.balance += reward;
   markLocalMutation();
@@ -2826,7 +2806,7 @@ async function apiPost(payload) {
   return await res.json();
 }
 
-/* ═══════════════ 1,000,000 ETB LEADERBOARD (WITH RESILIENT FALLBACK) ═══════════════ */
+/* ═══════════════ 1,000,000 ETB LEADERBOARD ═══════════════ */
 let allLbData = [];
 let isExpanded100 = false;
 const PRIZES_TOP10 = ['100,000 ETB', '70,000 ETB', '50,000 ETB', '30,000 ETB', '20,000 ETB', '15,000 ETB', '10,000 ETB', '8,000 ETB', '5,000 ETB', '3,000 ETB'];
@@ -2901,7 +2881,7 @@ function renderLeaderboardUI() {
         <div class="c-refs">${Number(u.referrals).toLocaleString()} ሰዎች ተጋብዘዋል</div>
       </div>
       <div class="c-prize-pill">${u.prize || getPrize(u.rank)}</div>
-      <span class="c-chev">›</span>
+      <span>›</span>
     </div>`;
   }).join('');
 }
@@ -2931,7 +2911,7 @@ async function fetchLiveLeaderboard() {
     let res;
     try {
       res = await fetch(`${SERVERS_CONFIG.LEADERBOARD_API_URL}?t=` + Date.now(), { headers: { 'Cache-Control': 'no-cache' } });
-    } catch(errLb) {
+    } catch (errLb) {
       res = await fetch(`${SERVERS_CONFIG.MAIN_SCRIPT_URL}?action=leaderboard&t=` + Date.now());
     }
     const json = await res.json();
@@ -3084,9 +3064,6 @@ function selFintechMethod(name, type) {
   markLocalMutation();
   toast(`${name} ተመርጧል`);
 }
-
-
-
 
 function renderWdButton() {
   const btn = document.getElementById('wdBtn');
@@ -3433,7 +3410,7 @@ async function safeInit() {
       S.totalRefs  = Number(u.totalReferrals) || 0;
       if (u.vipTier) S.vipTier = u.vipTier.toUpperCase();
       if (u.vipExpiry) S.vipExpiry = u.vipExpiry;
-      
+
       if (Array.isArray(u.completedTasks) && u.completedTasks.length > 0) {
         S.completedTasks = Array.from(new Set([...(S.completedTasks || []), ...u.completedTasks]));
       }
@@ -3755,12 +3732,15 @@ function launchSingleSupportAdModal(step) {
     show_11460944().catch(() => {});
   }
 
+
+
+
   let left = 15;
   clearInterval(supportAdTimerInterval);
   supportAdTimerInterval = setInterval(() => {
     left--;
     fill.style.width = `${((15 - left) / 15) * 100}%`;
-    txt.textContent = `${left}s ቀርቷል`;
+    txt.textContent =`${left}s ቀርቷል`;
 
     if (left <= 0) {
       clearInterval(supportAdTimerInterval);
@@ -3773,6 +3753,9 @@ function launchSingleSupportAdModal(step) {
     }
   }, 1000);
 }
+
+
+
 
 function closeSupportAdStepSuccess() {
   const modal = document.getElementById('supportAdModal');
@@ -3937,6 +3920,7 @@ function appendPhotoBubble(src, cap) {
 
 /* ═══════════════ WINDOW GLOBAL BINDINGS ═══════════════ */
 window.showPage = showPage;
+window.openFastKenoGame = openFastKenoGame;
 window.openVipUpgradeModal = openVipUpgradeModal;
 window.closeVipPaymentModal = closeVipPaymentModal;
 window.goPayStep = goPayStep;
@@ -3974,3 +3958,5 @@ window.toggleFull100List = toggleFull100List;
 </script>
 </body>
 </html>
+
+    
